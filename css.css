@@ -1,0 +1,219 @@
+@font-face {
+  font-family: SpaceMono-Regular;
+  src: url(fonts/SpaceMono-Regular.ttf);
+}
+
+@font-face {
+  font-family: SpaceMono-Bold;
+  src: url(fonts/SpaceMono-Bold.ttf);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+
+.wrapper {
+  background-color: #f6f8ff;
+  height: 900px;
+  display: flex;
+}
+.wrapper__content {
+  width: 730px;
+  align-self: center;
+  margin: auto auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  height: 26px;
+}
+.logo {
+  width: 128px;
+}
+
+.header__switchTheme {
+  display: flex;
+  width: 76px;
+}
+
+.theme {
+  height: 20px;
+  font-size: 13px;
+  line-height: 140%;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #4b6a9b;
+  font-family: SpaceMono-Bold;
+  display: block;
+  padding: 2px 0px 0px 0px;
+  margin: 0px 16px 0px 0px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+form-action {
+  box-shadow: 0px 0px 16px 16px #f6f8ff;
+}
+
+.searh-form {
+  display: flex;
+  margin: 40px 0px 40px 0px;
+  background-color: white;
+  height: 69px;
+  border-radius: 16px;
+}
+
+input {
+  border: none;
+  outline: none !important;
+  width: 100%;
+  color: #2b3442;
+  font-family: SpaceMono-Regular;
+  font-size: 18px;
+  line-height: 140%;
+}
+
+label {
+  margin: auto;
+}
+
+.search {
+  width: 69px;
+  display: flex;
+}
+
+label .icon {
+  height: 24px;
+  width: 24px;
+  padding: 0px 24px 0px 24px;
+}
+
+::placeholder {
+  color: #4b6a9b;
+  font-family: SpaceMono-Regular;
+  font-size: 18px;
+  line-height: 140%;
+}
+
+.searh-form button {
+  width: 140px;
+  height: 48px;
+  font-family: SpaceMono-Bold;
+  font-size: 16px;
+  line-height: 150%;
+  color: white;
+  background-color: #0079ff;
+  align-self: center;
+  border: none;
+  margin: 0px 10.5px 0px 0px;
+  border-radius: 10px;
+}
+
+.searh-form button:active {
+  background-color: #60abff;
+}
+
+.profile {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  padding: 48px;
+  box-shadow: 0px 0px 16px 16px #f6f8ff;
+}
+
+.profile img {
+  width: 117px;
+  height: 117px;
+  margin: 0px 32px 0px 0px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
+.main__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.main__header {
+  width: 480px;
+  margin: 0px 0px 24px 0px;
+}
+
+.main__header .name p {
+  color: #2b3442;
+  font-family: SpaceMono-Bold;
+  font-size: 26px;
+  line-height: 120%;
+  margin: 0px 0px 0px 0px;
+}
+
+.main__header .name a {
+  color: #0079ff;
+  font-family: SpaceMono-Regular;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.date {
+  color: #4b6a9b;
+  font-family: SpaceMono-Regular;
+  font-size: 15px;
+  line-height: 150%;
+}
+.gender {
+  color: #4b6a9b;
+  font-family: SpaceMono-Regular;
+  font-size: 15px;
+  line-height: 150%;
+  margin: 0px 0px 24px 0px;
+}
+.socialActivities {
+  background-color: #f6f8ff;
+  margin: 0px 0px 24px 0px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.socialActivities th {
+  color: #4b6a9b;
+  font-family: SpaceMono-Regular;
+  font-size: 13px;
+  line-height: 150%;
+  text-align: left;
+}
+
+.socialActivities td {
+  color: #2b3442;
+  font-family: SpaceMono-Bold;
+  font-size: 22px;
+  line-height: 140%;
+}
+
+.socials td {
+  color: #4b6a9b;
+  font-family: SpaceMono-Regular;
+  font-size: 15px;
+  line-height: 150%;
+}
+
+.socials a {
+  display: flex;
+  color: #4b6a9b;
+}
+
+.socials tr:first-child td:nth-child(2) {
+  display: flex;
+}
+
+.socials .icon {
+  margin: 0px 16px 0px 0px;
+}
